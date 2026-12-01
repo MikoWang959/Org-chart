@@ -51,7 +51,7 @@
 .directory-manager{display:flex;width:100%;min-width:0;align-items:center;gap:12px;padding:12px 13px;text-align:left;border:1px solid rgba(255,255,255,.95);border-radius:11px;color:var(--ink);background:#f7f5f0;box-shadow:4px 4px 10px rgba(208,204,197,.5),-4px -4px 10px rgba(255,255,255,.94);cursor:pointer}
 .directory-manager:hover{border-color:#c8d8f2;background:#f9f8f4}
 .directory-manager-avatar{display:grid;width:42px;height:42px;flex:0 0 42px;place-items:center;overflow:hidden;border:0;border-radius:50%;color:#fff;background:#f8f6f2;box-shadow:none;font-size:10pt;font-weight:750}
-.directory-manager-avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:center top;filter:grayscale(1)}
+.directory-manager-avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:contain;object-position:center;transform:none;transform-origin:center;filter:grayscale(1)}
 .directory-manager-copy{display:block;min-width:0;flex:1}
 .directory-manager-copy strong,.directory-manager-copy span{display:block}
 .directory-manager-copy span{margin-top:3px;color:var(--muted);font-size:10pt}
@@ -62,10 +62,10 @@
 .leader-subpage-link:focus-visible{outline:2px solid var(--blue);outline-offset:2px;border-radius:3px}
 .person-card:focus-visible,.lead-person:focus-visible,.executive-card:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 .avatar{overflow:hidden}
-.avatar:has(> img){background:transparent}
-.avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:center top;filter:grayscale(1)}
+.avatar:has(> img){background:#fff}
+.avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:contain;object-position:center;transform:none;transform-origin:center;filter:grayscale(1)}
 .directory-avatar{overflow:hidden;border-radius:50%}
-.directory-avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:cover;object-position:center top;filter:grayscale(1)}
+.directory-avatar img{display:block;width:100%;height:100%;border-radius:inherit;object-fit:contain;object-position:center;transform:none;transform-origin:center;filter:grayscale(1)}
 @media(max-width:640px){.directory-panel{top:auto;right:0;bottom:0;width:100%;height:min(86dvh,720px);padding:21px;border-top:1px solid rgba(178,174,166,.45);border-left:0;border-radius:20px 20px 0 0;box-shadow:0 -15px 42px rgba(45,47,50,.13);transform:translateY(103%)}.directory-panel.open{transform:translateY(0)}.directory-profile{margin-top:20px}}
 
 /* Keep focus-area portraits the same size across all team-map layouts. */
