@@ -7,9 +7,9 @@
   <title>Product Marketing Networking — Team Map</title>
   <link rel="stylesheet" href="assets/team-maps.css">
   <style>
-    .domain-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); align-items:start; gap:16px; }
+    .domain-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); align-items:start; gap:16px; }
     .domain { min-width:0; padding:12px; border:1px solid rgba(255,255,255,.96); border-radius:16px; background:rgba(247,244,239,.78); box-shadow:5px 5px 12px rgba(209,205,198,.42),-5px -5px 12px #fffdfa; }
-    .domain:first-child { grid-column:1 / -1; }
+    .domain:first-child { grid-column:auto; }
     .domain > .group-title { justify-content:flex-start; min-height:48px; margin-bottom:10px; text-align:left; }
     .domain-lead { margin-bottom:10px; }
     .specialty-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:10px; }
@@ -66,7 +66,7 @@
   <link rel="stylesheet" href="assets/layout-fixes.css">
 </head>
 <body>
-<main class="page product-page">
+<main class="page product-page networking-page">
   <header class="topbar">
     <div>
       <a class="back" href="index.html" aria-label="Back to Marketing City home"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5m7 7-7-7 7-7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Back to Marketing City</a>
