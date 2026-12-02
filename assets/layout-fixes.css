@@ -1063,3 +1063,61 @@ main.shell {
 #app .role-pill,
 main.page .role,
 main.page .role-pill { display: none !important; }
+
+/* The AMER focus areas use three columns at desktop widths, then reflow. */
+.amer-page > .group-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  .amer-page > .group-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .amer-page > .group-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Keep the IIoT focus areas at four columns on desktop, then reflow. */
+#app.iiot-page .teams-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 900px) {
+  #app.iiot-page .teams-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* Give Savannah Ober’s portrait the same centered 10% zoom everywhere it appears. */
+.avatar img[src*="savannah-ober-face.jpg"],
+.directory-avatar img[src*="savannah-ober-face.jpg"] {
+  transform: scale(1.1) !important;
+  transform-origin: center;
+}
+
+/* Product Networking: give PINs the full top row, with three specialties below. */
+main.networking-page > .domain-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+}
+main.networking-page > .domain-grid > .domain:first-child {
+  grid-column: 1 / -1 !important;
+  grid-row: auto !important;
+}
+main.networking-page > .domain-grid > .domain:first-child .specialty-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  main.networking-page > .domain-grid > .domain:first-child .specialty-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  main.networking-page > .domain-grid {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+  main.networking-page > .domain-grid > .domain:first-child {
+    grid-column: auto !important;
+  }
+}
+
+/* APJC focus areas: three across on desktop, with the remaining two wrapping below. */
+.apjc-page > .group-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+@media (max-width: 900px) {
+  .apjc-page > .group-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .apjc-page > .group-grid { grid-template-columns: minmax(0, 1fr); }
+}
